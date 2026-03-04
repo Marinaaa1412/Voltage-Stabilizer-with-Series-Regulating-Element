@@ -1,0 +1,778 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |                net     pins                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  GND          pins ADDED TO this new net
+                                 D7.C           DZ1.1          J1.2           
+                                 J2.2           LED2.2         Q8.2           
+                                 R6.1           R12.1          R17.1          
+                                 R24.1          RL7.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14419       pins ADDED TO this new net
+                                 Q7.3           Q9.1           R18.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14549       pins ADDED TO this new net
+                                 Q3.3           Q5.3           Q7.1           
+                                 Q8.3           Q9.3           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14575       pins ADDED TO this new net
+                                 R7.2           R8.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14579       pins ADDED TO this new net
+                                 R9.2           R10.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14583       pins ADDED TO this new net
+                                 Q4.2           R13.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14589       pins ADDED TO this new net
+                                 Q5.2           R14.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14635       pins ADDED TO this new net
+                                 LED1.2         Q1.1           R1.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14707       pins ADDED TO this new net
+                                 Q1.2           R7.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14763       pins ADDED TO this new net
+                                 D6.A           Q6.1           R9.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14767       pins ADDED TO this new net
+                                 Q2.3           Q4.1           Q4.3           
+                                 Q5.1           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N14893       pins ADDED TO this new net
+                                 DZ1.3          Q1.3           Q2.1           
+                                 R15.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15029       pins ADDED TO this new net
+                                 Q3.1           RP1.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |                net     pins                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  N15035       pins ADDED TO this new net
+                                 R1.1           R2.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15039       pins ADDED TO this new net
+                                 Q2.2           Q3.2           Q6.3           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15145       pins ADDED TO this new net
+                                 Q8.1           R16.2          R17.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15179       pins ADDED TO this new net
+                                 R2.1           R3.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15261       pins ADDED TO this new net
+                                 Q6.2           R11.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15271       pins ADDED TO this new net
+                                 R3.1           R4.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15359       pins ADDED TO this new net
+                                 R4.1           R5.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15363       pins ADDED TO this new net
+                                 R11.1          R12.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15441       pins ADDED TO this new net
+                                 R5.1           R6.2           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N16837       pins ADDED TO this new net
+                                 R20.2          R21.1          R22.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N17844       pins ADDED TO this new net
+                                 R18.2          R19.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N17848       pins ADDED TO this new net
+                                 R19.2          R20.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N22425       pins ADDED TO this new net
+                                 R28.1          R29.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N22429       pins ADDED TO this new net
+                                 R29.1          R30.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N24154       pins ADDED TO this new net
+                                 D6.C           D7.A           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |                net     pins                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  N36755       pins ADDED TO this new net
+                                 LED2.1         R30.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N37291       pins ADDED TO this new net
+                                 R23.1          R26.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N37295       pins ADDED TO this new net
+                                 R26.1          R27.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N37493       pins ADDED TO this new net
+                                 R24.2          RP1.3          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N37497       pins ADDED TO this new net
+                                 R27.1          RP1.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N45395       pins ADDED TO this new net
+                                 RL6.1          RL7.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N45399       pins ADDED TO this new net
+                                 RL5.1          RL6.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N45403       pins ADDED TO this new net
+                                 RL4.1          RL5.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N45407       pins ADDED TO this new net
+                                 RL3.1          RL4.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N45411       pins ADDED TO this new net
+                                 RL2.1          RL3.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N150730      pins ADDED TO this new net
+                                 R15.2          R16.1          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N450071      pins ADDED TO this new net
+                                 RL1.1          RL2.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  VIN          pins ADDED TO this new net
+                                 J1.1           LED1.1         Q7.2           
+                                 R8.2           R10.2          R13.2          
+                                 R14.2          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  VOUT         pins ADDED TO this new net
+                                 J2.1           Q9.2           R21.2          
+                                 R22.2          R23.2          R28.2          
+                                 RL1.2          
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ BZX84-C5V6_2_TO236AASOT23_BZX84-C5V6
+ CONN TRBLK 2_SMR2512_CONN TRBLK 2
+ D1N4148_1_SMD0805_D1N4148
+ D1N4148_2_SMD0805_D1N4148
+ LED_1_SMD080512_3V,LED,LED
+ POT_3314G-1-102E_10K
+ QBC846B_0_TO236AASOT23_QBC846B
+ QBC856B_0_TO236AASOT23_QBC856B
+ QMJD31C_0_TO-252-3_QMJD31C
+ R_RESC2012X65N_0.47
+ R_RESC2012X65N_1.5K
+ R_RESC2012X65N_1K
+ R_RESC2012X65N_2.2K
+ R_RESC2012X65N_10K
+ R_RESC2012X65N_15K
+ R_RESC2012X65N_1
+ R_RESC2012X65N_10
+ R_RESC2012X65N_68
+ R_RESC2012X65N_82
+ R_RESC2012X65N_150
+ R_RESC2012X65N_220
+ R_RESC2012X65N_330
+ R_RESC2012X65N_470
+ R_RESC2012X65N_820
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENTS ADDED to design                                                   |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type                                           |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ D6                  D1N4148_1_SMD0805_D1N4148 
+ D7                  D1N4148_2_SMD0805_D1N4148 
+ DZ1                 BZX84-C5V6_2_TO236AASOT23_BZX84-C5V6 
+ J1                  CONN TRBLK 2_SMR2512_CONN TRBLK 2 
+ J2                  CONN TRBLK 2_SMR2512_CONN TRBLK 2 
+ LED1                LED_1_SMD080512_3V,LED,LED 
+ LED2                LED_1_SMD080512_3V,LED,LED 
+ Q1                  QBC856B_0_TO236AASOT23_QBC856B 
+ Q2                  QBC846B_0_TO236AASOT23_QBC846B 
+ Q3                  QBC846B_0_TO236AASOT23_QBC846B 
+ Q4                  QBC856B_0_TO236AASOT23_QBC856B 
+ Q5                  QBC856B_0_TO236AASOT23_QBC856B 
+ Q6                  QBC846B_0_TO236AASOT23_QBC846B 
+ Q7                  QMJD31C_0_TO-252-3_QMJD31C 
+ Q8                  QBC846B_0_TO236AASOT23_QBC846B 
+ Q9                  QBC846B_0_TO236AASOT23_QBC846B 
+ R1                  R_RESC2012X65N_470    
+ R2                  R_RESC2012X65N_470    
+ R3                  R_RESC2012X65N_470    
+ R4                  R_RESC2012X65N_470    
+ R5                  R_RESC2012X65N_470    
+ R6                  R_RESC2012X65N_470    
+ R7                  R_RESC2012X65N_82     
+ R8                  R_RESC2012X65N_330    
+ R9                  R_RESC2012X65N_10K    
+ R10                 R_RESC2012X65N_10K    
+ R11                 R_RESC2012X65N_82     
+ R12                 R_RESC2012X65N_68     
+ R13                 R_RESC2012X65N_820    
+ R14                 R_RESC2012X65N_820    
+ R15                 R_RESC2012X65N_10K    
+ R16                 R_RESC2012X65N_10K    
+ R17                 R_RESC2012X65N_2.2K   
+ R18                 R_RESC2012X65N_0.47   
+ R19                 R_RESC2012X65N_0.47   
+ R20                 R_RESC2012X65N_0.47   
+ R21                 R_RESC2012X65N_0.47   
+ R22                 R_RESC2012X65N_1      
+ R23                 R_RESC2012X65N_15K    
+ R24                 R_RESC2012X65N_10K    
+ R26                 R_RESC2012X65N_1K     
+ R27                 R_RESC2012X65N_1.5K   
+ R28                 R_RESC2012X65N_470    
+ R29                 R_RESC2012X65N_470    
+ R30                 R_RESC2012X65N_470    
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   6  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENTS ADDED to design                                                   |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type                                           |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ RL1                 R_RESC2012X65N_220    
+ RL2                 R_RESC2012X65N_220    
+ RL3                 R_RESC2012X65N_220    
+ RL4                 R_RESC2012X65N_220    
+ RL5                 R_RESC2012X65N_150    
+ RL6                 R_RESC2012X65N_10     
+ RL7                 R_RESC2012X65N_10     
+ RP1                 POT_3314G-1-102E_10K  
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   7  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ D6.C                           PRIM_FILE      .\pstchip.dat
+ D6.C                           SCH_BBOX       (220,360,240,370)
+ D6.C                           SCH_MIRROR     (0)
+ D6.C                           SCH_ORIENT     (270)
+ D6.C                           XY             (220,360)
+ D7.C                           PRIM_FILE      .\pstchip.dat
+ D7.C                           SCH_BBOX       (220,500,240,510)
+ D7.C                           SCH_MIRROR     (0)
+ D7.C                           SCH_ORIENT     (270)
+ D7.C                           XY             (220,500)
+ DZ1.2                          PRIM_FILE      .\pstchip.dat
+ DZ1.2                          SCH_BBOX       (150,380,170,410)
+ DZ1.2                          SCH_MIRROR     (0)
+ DZ1.2                          SCH_ORIENT     (90)
+ DZ1.2                          XY             (150,380)
+ J1.2                           PRIM_FILE      .\pstchip.dat
+ J1.2                           SCH_BBOX       (10,120,40,140)
+ J1.2                           SCH_MIRROR     (0)
+ J1.2                           SCH_ORIENT     (90)
+ J1.2                           XY             (10,120)
+ J2.2                           PRIM_FILE      .\pstchip.dat
+ J2.2                           SCH_BBOX       (860,100,890,120)
+ J2.2                           SCH_MIRROR     (0)
+ J2.2                           SCH_ORIENT     (90)
+ J2.2                           XY             (860,100)
+ LED1.2                         PRIM_FILE      .\pstchip.dat
+ LED1.2                         SCH_BBOX       (70,70,90,110)
+ LED1.2                         SCH_MIRROR     (0)
+ LED1.2                         SCH_ORIENT     (270)
+ LED1.2                         XY             (70,70)
+ LED2.2                         PRIM_FILE      .\pstchip.dat
+ LED2.2                         SCH_BBOX       (810,300,830,340)
+ LED2.2                         SCH_MIRROR     (0)
+ LED2.2                         SCH_ORIENT     (270)
+ LED2.2                         XY             (810,300)
+ Q1.2                           PRIM_FILE      .\pstchip.dat
+ Q1.2                           SCH_BBOX       (140,170,160,190)
+ Q1.2                           SCH_MIRROR     (1)
+ Q1.2                           SCH_ORIENT     (180)
+ Q1.2                           XY             (140,170)
+ Q2.2                           PRIM_FILE      .\pstchip.dat
+ Q2.2                           SCH_BBOX       (270,220,290,240)
+ Q2.2                           SCH_MIRROR     (0)
+ Q2.2                           SCH_ORIENT     (0)
+ Q2.2                           XY             (270,220)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   8  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ Q3.2                           PRIM_FILE      .\pstchip.dat
+ Q3.2                           SCH_BBOX       (370,220,390,240)
+ Q3.2                           SCH_MIRROR     (1)
+ Q3.2                           SCH_ORIENT     (0)
+ Q3.2                           XY             (370,220)
+ Q4.2                           PRIM_FILE      .\pstchip.dat
+ Q4.2                           SCH_BBOX       (290,140,310,160)
+ Q4.2                           SCH_MIRROR     (0)
+ Q4.2                           SCH_ORIENT     (180)
+ Q4.2                           XY             (290,140)
+ Q5.2                           PRIM_FILE      .\pstchip.dat
+ Q5.2                           SCH_BBOX       (350,140,370,160)
+ Q5.2                           SCH_MIRROR     (1)
+ Q5.2                           SCH_ORIENT     (180)
+ Q5.2                           XY             (350,140)
+ Q6.2                           PRIM_FILE      .\pstchip.dat
+ Q6.2                           SCH_BBOX       (310,310,330,330)
+ Q6.2                           SCH_MIRROR     (0)
+ Q6.2                           SCH_ORIENT     (0)
+ Q6.2                           XY             (310,310)
+ Q7.3                           PRIM_FILE      .\pstchip.dat
+ Q7.3                           SCH_BBOX       (420,30,440,50)
+ Q7.3                           SCH_MIRROR     (0)
+ Q7.3                           SCH_ORIENT     (90)
+ Q7.3                           XY             (420,30)
+ Q8.2                           PRIM_FILE      .\pstchip.dat
+ Q8.2                           SCH_BBOX       (410,270,430,290)
+ Q8.2                           SCH_MIRROR     (0)
+ Q8.2                           SCH_ORIENT     (0)
+ Q8.2                           XY             (410,270)
+ Q9.2                           PRIM_FILE      .\pstchip.dat
+ Q9.2                           SCH_BBOX       (460,160,480,180)
+ Q9.2                           SCH_MIRROR     (1)
+ Q9.2                           SCH_ORIENT     (90)
+ Q9.2                           XY             (460,160)
+ R1.2                           PRIM_FILE      .\pstchip.dat
+ R1.2                           SCH_BBOX       (70,210,90,230)
+ R1.2                           SCH_MIRROR     (0)
+ R1.2                           SCH_ORIENT     (90)
+ R1.2                           XY             (70,210)
+ R2.2                           PRIM_FILE      .\pstchip.dat
+ R2.2                           SCH_BBOX       (70,270,90,290)
+ R2.2                           SCH_MIRROR     (0)
+ R2.2                           SCH_ORIENT     (90)
+ R2.2                           XY             (70,270)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   9  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R3.2                           PRIM_FILE      .\pstchip.dat
+ R3.2                           SCH_BBOX       (70,330,90,350)
+ R3.2                           SCH_MIRROR     (0)
+ R3.2                           SCH_ORIENT     (90)
+ R3.2                           XY             (70,330)
+ R4.2                           PRIM_FILE      .\pstchip.dat
+ R4.2                           SCH_BBOX       (70,390,90,410)
+ R4.2                           SCH_MIRROR     (0)
+ R4.2                           SCH_ORIENT     (90)
+ R4.2                           XY             (70,390)
+ R5.2                           PRIM_FILE      .\pstchip.dat
+ R5.2                           SCH_BBOX       (70,460,90,480)
+ R5.2                           SCH_MIRROR     (0)
+ R5.2                           SCH_ORIENT     (90)
+ R5.2                           XY             (70,460)
+ R6.2                           PRIM_FILE      .\pstchip.dat
+ R6.2                           SCH_BBOX       (70,520,90,540)
+ R6.2                           SCH_MIRROR     (0)
+ R6.2                           SCH_ORIENT     (90)
+ R6.2                           XY             (70,520)
+ R7.2                           PRIM_FILE      .\pstchip.dat
+ R7.2                           SCH_BBOX       (150,110,170,130)
+ R7.2                           SCH_MIRROR     (0)
+ R7.2                           SCH_ORIENT     (90)
+ R7.2                           XY             (150,110)
+ R8.2                           PRIM_FILE      .\pstchip.dat
+ R8.2                           SCH_BBOX       (150,50,170,70)
+ R8.2                           SCH_MIRROR     (0)
+ R8.2                           SCH_ORIENT     (90)
+ R8.2                           XY             (150,50)
+ R9.2                           PRIM_FILE      .\pstchip.dat
+ R9.2                           SCH_BBOX       (220,120,240,140)
+ R9.2                           SCH_MIRROR     (0)
+ R9.2                           SCH_ORIENT     (90)
+ R9.2                           XY             (220,120)
+ R10.2                          PRIM_FILE      .\pstchip.dat
+ R10.2                          SCH_BBOX       (220,50,240,70)
+ R10.2                          SCH_MIRROR     (0)
+ R10.2                          SCH_ORIENT     (90)
+ R10.2                          XY             (220,50)
+ R11.2                          PRIM_FILE      .\pstchip.dat
+ R11.2                          SCH_BBOX       (320,380,340,400)
+ R11.2                          SCH_MIRROR     (0)
+ R11.2                          SCH_ORIENT     (90)
+ R11.2                          XY             (320,380)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  10  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R12.2                          PRIM_FILE      .\pstchip.dat
+ R12.2                          SCH_BBOX       (320,450,340,470)
+ R12.2                          SCH_MIRROR     (0)
+ R12.2                          SCH_ORIENT     (90)
+ R12.2                          XY             (320,450)
+ R13.2                          PRIM_FILE      .\pstchip.dat
+ R13.2                          SCH_BBOX       (280,50,300,70)
+ R13.2                          SCH_MIRROR     (0)
+ R13.2                          SCH_ORIENT     (90)
+ R13.2                          XY             (280,50)
+ R14.2                          PRIM_FILE      .\pstchip.dat
+ R14.2                          SCH_BBOX       (360,50,380,70)
+ R14.2                          SCH_MIRROR     (0)
+ R14.2                          SCH_ORIENT     (90)
+ R14.2                          XY             (360,50)
+ R15.2                          PRIM_FILE      .\pstchip.dat
+ R15.2                          SCH_BBOX       (250,270,270,290)
+ R15.2                          SCH_MIRROR     (0)
+ R15.2                          SCH_ORIENT     (0)
+ R15.2                          XY             (250,270)
+ R16.2                          PRIM_FILE      .\pstchip.dat
+ R16.2                          SCH_BBOX       (290,270,310,290)
+ R16.2                          SCH_MIRROR     (0)
+ R16.2                          SCH_ORIENT     (0)
+ R16.2                          XY             (290,270)
+ R17.2                          PRIM_FILE      .\pstchip.dat
+ R17.2                          SCH_BBOX       (370,400,390,420)
+ R17.2                          SCH_MIRROR     (0)
+ R17.2                          SCH_ORIENT     (90)
+ R17.2                          XY             (370,400)
+ R18.2                          PRIM_FILE      .\pstchip.dat
+ R18.2                          SCH_BBOX       (500,20,520,40)
+ R18.2                          SCH_MIRROR     (0)
+ R18.2                          SCH_ORIENT     (0)
+ R18.2                          XY             (500,20)
+ R19.2                          PRIM_FILE      .\pstchip.dat
+ R19.2                          SCH_BBOX       (550,20,570,40)
+ R19.2                          SCH_MIRROR     (0)
+ R19.2                          SCH_ORIENT     (0)
+ R19.2                          XY             (550,20)
+ R20.2                          PRIM_FILE      .\pstchip.dat
+ R20.2                          SCH_BBOX       (600,20,620,40)
+ R20.2                          SCH_MIRROR     (0)
+ R20.2                          SCH_ORIENT     (0)
+ R20.2                          XY             (600,20)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  11  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R21.2                          PRIM_FILE      .\pstchip.dat
+ R21.2                          SCH_BBOX       (650,20,670,40)
+ R21.2                          SCH_MIRROR     (0)
+ R21.2                          SCH_ORIENT     (0)
+ R21.2                          XY             (650,20)
+ R22.2                          PRIM_FILE      .\pstchip.dat
+ R22.2                          SCH_BBOX       (650,60,670,80)
+ R22.2                          SCH_MIRROR     (0)
+ R22.2                          SCH_ORIENT     (0)
+ R22.2                          XY             (650,60)
+ R23.2                          PRIM_FILE      .\pstchip.dat
+ R23.2                          SCH_BBOX       (710,50,730,70)
+ R23.2                          SCH_MIRROR     (0)
+ R23.2                          SCH_ORIENT     (90)
+ R23.2                          XY             (710,50)
+ R24.2                          PRIM_FILE      .\pstchip.dat
+ R24.2                          SCH_BBOX       (710,320,730,340)
+ R24.2                          SCH_MIRROR     (0)
+ R24.2                          SCH_ORIENT     (90)
+ R24.2                          XY             (710,320)
+ R26.2                          PRIM_FILE      .\pstchip.dat
+ R26.2                          SCH_BBOX       (710,100,730,120)
+ R26.2                          SCH_MIRROR     (0)
+ R26.2                          SCH_ORIENT     (90)
+ R26.2                          XY             (710,100)
+ R27.2                          PRIM_FILE      .\pstchip.dat
+ R27.2                          SCH_BBOX       (710,160,730,180)
+ R27.2                          SCH_MIRROR     (0)
+ R27.2                          SCH_ORIENT     (90)
+ R27.2                          XY             (710,160)
+ R28.2                          PRIM_FILE      .\pstchip.dat
+ R28.2                          SCH_BBOX       (810,50,830,70)
+ R28.2                          SCH_MIRROR     (0)
+ R28.2                          SCH_ORIENT     (90)
+ R28.2                          XY             (810,50)
+ R29.2                          PRIM_FILE      .\pstchip.dat
+ R29.2                          SCH_BBOX       (810,110,830,130)
+ R29.2                          SCH_MIRROR     (0)
+ R29.2                          SCH_ORIENT     (90)
+ R29.2                          XY             (810,110)
+ R30.2                          PRIM_FILE      .\pstchip.dat
+ R30.2                          SCH_BBOX       (810,160,830,180)
+ R30.2                          SCH_MIRROR     (0)
+ R30.2                          SCH_ORIENT     (90)
+ R30.2                          XY             (810,160)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  12  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ RL1.2                          PRIM_FILE      .\pstchip.dat
+ RL1.2                          SCH_BBOX       (760,50,780,70)
+ RL1.2                          SCH_MIRROR     (0)
+ RL1.2                          SCH_ORIENT     (90)
+ RL1.2                          XY             (760,50)
+ RL2.2                          PRIM_FILE      .\pstchip.dat
+ RL2.2                          SCH_BBOX       (760,90,780,110)
+ RL2.2                          SCH_MIRROR     (0)
+ RL2.2                          SCH_ORIENT     (90)
+ RL2.2                          XY             (760,90)
+ RL3.2                          PRIM_FILE      .\pstchip.dat
+ RL3.2                          SCH_BBOX       (760,160,780,180)
+ RL3.2                          SCH_MIRROR     (0)
+ RL3.2                          SCH_ORIENT     (90)
+ RL3.2                          XY             (760,160)
+ RL4.2                          PRIM_FILE      .\pstchip.dat
+ RL4.2                          SCH_BBOX       (760,220,780,240)
+ RL4.2                          SCH_MIRROR     (0)
+ RL4.2                          SCH_ORIENT     (90)
+ RL4.2                          XY             (760,220)
+ RL5.2                          PRIM_FILE      .\pstchip.dat
+ RL5.2                          SCH_BBOX       (760,300,780,320)
+ RL5.2                          SCH_MIRROR     (0)
+ RL5.2                          SCH_ORIENT     (90)
+ RL5.2                          XY             (760,300)
+ RL6.2                          PRIM_FILE      .\pstchip.dat
+ RL6.2                          SCH_BBOX       (760,370,780,390)
+ RL6.2                          SCH_MIRROR     (0)
+ RL6.2                          SCH_ORIENT     (90)
+ RL6.2                          XY             (760,370)
+ RL7.2                          PRIM_FILE      .\pstchip.dat
+ RL7.2                          SCH_BBOX       (760,460,780,480)
+ RL7.2                          SCH_MIRROR     (0)
+ RL7.2                          SCH_ORIENT     (90)
+ RL7.2                          XY             (760,460)
+ RP1.2                          PRIM_FILE      .\pstchip.dat
+ RP1.2                          SCH_BBOX       (710,220,730,240)
+ RP1.2                          SCH_MIRROR     (0)
+ RP1.2                          SCH_ORIENT     (270)
+ RP1.2                          XY             (710,220)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  13  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| PIN PROPERTIES added to design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    pin_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ D6.A                           SCH_LOC        (230,360)
+ D6.C                           SCH_LOC        (230,370)
+ D7.A                           SCH_LOC        (230,500)
+ D7.C                           SCH_LOC        (230,510)
+ DZ1.1                          SCH_LOC        (160,410)
+ DZ1.3                          SCH_LOC        (160,380)
+ J1.1                           SCH_LOC        (20,120)
+ J1.2                           SCH_LOC        (30,120)
+ J2.1                           SCH_LOC        (870,100)
+ J2.2                           SCH_LOC        (880,100)
+ LED1.1                         SCH_LOC        (80,70)
+ LED1.2                         SCH_LOC        (80,110)
+ LED2.1                         SCH_LOC        (820,300)
+ LED2.2                         SCH_LOC        (820,340)
+ Q1.1                           SCH_LOC        (140,180)
+ Q1.2                           SCH_LOC        (160,170)
+ Q1.3                           SCH_LOC        (160,190)
+ Q2.1                           SCH_LOC        (270,230)
+ Q2.2                           SCH_LOC        (290,240)
+ Q2.3                           SCH_LOC        (290,220)
+ Q3.1                           SCH_LOC        (390,230)
+ Q3.2                           SCH_LOC        (370,240)
+ Q3.3                           SCH_LOC        (370,220)
+ Q4.1                           SCH_LOC        (310,150)
+ Q4.2                           SCH_LOC        (290,140)
+ Q4.3                           SCH_LOC        (290,160)
+ Q5.1                           SCH_LOC        (350,150)
+ Q5.2                           SCH_LOC        (370,140)
+ Q5.3                           SCH_LOC        (370,160)
+ Q6.1                           SCH_LOC        (310,320)
+ Q6.2                           SCH_LOC        (330,330)
+ Q6.3                           SCH_LOC        (330,310)
+ Q7.1                           SCH_LOC        (430,50)
+ Q7.2                           SCH_LOC        (420,30)
+ Q7.3                           SCH_LOC        (440,30)
+ Q8.1                           SCH_LOC        (410,280)
+ Q8.2                           SCH_LOC        (430,290)
+ Q8.3                           SCH_LOC        (430,270)
+ Q9.1                           SCH_LOC        (470,160)
+ Q9.2                           SCH_LOC        (480,180)
+ Q9.3                           SCH_LOC        (460,180)
+ R1.1                           SCH_LOC        (80,230)
+ R1.2                           SCH_LOC        (80,210)
+ R2.1                           SCH_LOC        (80,290)
+ R2.2                           SCH_LOC        (80,270)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  14  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| PIN PROPERTIES added to design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    pin_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R3.1                           SCH_LOC        (80,350)
+ R3.2                           SCH_LOC        (80,330)
+ R4.1                           SCH_LOC        (80,410)
+ R4.2                           SCH_LOC        (80,390)
+ R5.1                           SCH_LOC        (80,480)
+ R5.2                           SCH_LOC        (80,460)
+ R6.1                           SCH_LOC        (80,540)
+ R6.2                           SCH_LOC        (80,520)
+ R7.1                           SCH_LOC        (160,130)
+ R7.2                           SCH_LOC        (160,110)
+ R8.1                           SCH_LOC        (160,70)
+ R8.2                           SCH_LOC        (160,50)
+ R9.1                           SCH_LOC        (230,140)
+ R9.2                           SCH_LOC        (230,120)
+ R10.1                          SCH_LOC        (230,70)
+ R10.2                          SCH_LOC        (230,50)
+ R11.1                          SCH_LOC        (330,400)
+ R11.2                          SCH_LOC        (330,380)
+ R12.1                          SCH_LOC        (330,470)
+ R12.2                          SCH_LOC        (330,450)
+ R13.1                          SCH_LOC        (290,70)
+ R13.2                          SCH_LOC        (290,50)
+ R14.1                          SCH_LOC        (370,70)
+ R14.2                          SCH_LOC        (370,50)
+ R15.1                          SCH_LOC        (250,280)
+ R15.2                          SCH_LOC        (270,280)
+ R16.1                          SCH_LOC        (290,280)
+ R16.2                          SCH_LOC        (310,280)
+ R17.1                          SCH_LOC        (380,420)
+ R17.2                          SCH_LOC        (380,400)
+ R18.1                          SCH_LOC        (500,30)
+ R18.2                          SCH_LOC        (520,30)
+ R19.1                          SCH_LOC        (550,30)
+ R19.2                          SCH_LOC        (570,30)
+ R20.1                          SCH_LOC        (600,30)
+ R20.2                          SCH_LOC        (620,30)
+ R21.1                          SCH_LOC        (650,30)
+ R21.2                          SCH_LOC        (670,30)
+ R22.1                          SCH_LOC        (650,70)
+ R22.2                          SCH_LOC        (670,70)
+ R23.1                          SCH_LOC        (720,70)
+ R23.2                          SCH_LOC        (720,50)
+ R24.1                          SCH_LOC        (720,340)
+ R24.2                          SCH_LOC        (720,320)
+ R26.1                          SCH_LOC        (720,120)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  15  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| PIN PROPERTIES added to design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    pin_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R26.2                          SCH_LOC        (720,100)
+ R27.1                          SCH_LOC        (720,180)
+ R27.2                          SCH_LOC        (720,160)
+ R28.1                          SCH_LOC        (820,70)
+ R28.2                          SCH_LOC        (820,50)
+ R29.1                          SCH_LOC        (820,130)
+ R29.2                          SCH_LOC        (820,110)
+ R30.1                          SCH_LOC        (820,180)
+ R30.2                          SCH_LOC        (820,160)
+ RL1.1                          SCH_LOC        (770,70)
+ RL1.2                          SCH_LOC        (770,50)
+ RL2.1                          SCH_LOC        (770,110)
+ RL2.2                          SCH_LOC        (770,90)
+ RL3.1                          SCH_LOC        (770,180)
+ RL3.2                          SCH_LOC        (770,160)
+ RL4.1                          SCH_LOC        (770,240)
+ RL4.2                          SCH_LOC        (770,220)
+ RL5.1                          SCH_LOC        (770,320)
+ RL5.2                          SCH_LOC        (770,300)
+ RL6.1                          SCH_LOC        (770,390)
+ RL6.2                          SCH_LOC        (770,370)
+ RL7.1                          SCH_LOC        (770,480)
+ RL7.2                          SCH_LOC        (770,460)
+ RP1.1                          SCH_LOC        (720,220)
+ RP1.2                          SCH_LOC        (710,230)
+ RP1.3                          SCH_LOC        (720,240)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page  16  |
+|------------------------------------------------------------------------------|
+|  C:.../Schematics/allegro/stabilizator_ers_ndc.brd                           |
+|                                                    Fri Dec  5 17:34:24 2025  |
+|------------------------------------------------------------------------------|
+| PIN PROPERTIES added to design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    pin_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|------------------------------------------------------------------------------|
+|       Nets changed          :     116                                        |
+|       Comp definitions added:      24                                        |
+|       Components added      :      53                                        |
+|       Pin property added    :     116                                        |
+|       Slot property added   :     265                                        |
+|                                                                              |
+|   Total ECO changes reported:     574                                        |
+|------------------------------------------------------------------------------|

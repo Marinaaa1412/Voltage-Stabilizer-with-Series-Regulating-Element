@@ -1,0 +1,5 @@
+* PSpice Model Editor - Version 25.1.0
+
+*$
+.model Dbreak D Is=25n Rs=1 N=1.9 TT=4n Cjo=4p Bv=100 Ibv=5u
+*$

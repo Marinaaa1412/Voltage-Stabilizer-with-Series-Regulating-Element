@@ -1,0 +1,90 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Allegro Netrev Import Logic                                      )
+(                                                                     )
+(    Drawing          : stabilizator_ers_ndc.brd                      )
+(    Software Version : 25.1P001                                      )
+(    Date/Time        : Fri Dec  5 17:34:24 2025                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+------ Directives ------------
+
+Ripup etch:                  No
+Ripup delete first segment:  No
+Ripup retain bondwire:       No
+Ripup symbols:               Always
+Missing symbol has error:    No
+DRC update:                  Yes
+Schematic directory:         'c:\folder_proiect\p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx\schematics\allegro'
+Design Directory:            'C:/folder_proiect/P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX/Schematics/allegro'
+Old design name:             'C:/folder_proiect/P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX/Schematics/allegro/stabilizator_ers_ndc.brd'
+New design name:             'C:/folder_proiect/P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX/Schematics/allegro/stabilizator_ers_ndc.brd'
+
+CmdLine: netrev.exe -y 1 -n -i c:\folder_proiect\p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx\schematics\allegro C:/folder_proiect/P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX/Schematics/allegro/stabilizator_ers_ndc.brd C:/folder_proiect/P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX/Schematics/allegro/stabilizator_ers_ndc.brd
+
+------ Preparing to read pst files ------
+
+Starting to read c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstchip.dat 
+   Finished reading c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstchip.dat (00:00:00.00)
+Starting to read c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstxprt.dat 
+   Finished reading c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstxprt.dat (00:00:00.00)
+Starting to read c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstxnet.dat 
+   Finished reading c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstxnet.dat (00:00:00.00)
+
+------ Oversights/Warnings/Errors ------
+
+
+------ Library Paths ------
+MODULEPATH =  . 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/modules 
+
+PSMPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/symbols 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/pcb/pcb_lib/symbols 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/pcb/allegrolib/symbols 
+
+PADPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/padstacks 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/pcb/pcb_lib/symbols 
+           C:/Cadence/OrCADX_25.1/share/orApps/OrCaptureApp/../../../share/pcb/allegrolib/symbols 
+
+
+------ Summary Statistics ------
+
+
+netrev run on Dec 5 17:34:24 2025
+   DESIGN NAME : 'STABILIZATOR_ERS_NDC'
+   PACKAGING ON Sep 14 2025 20:02:13
+
+   COMPILE 'logic'
+   CHECK_PIN_NAMES OFF
+   CROSS_REFERENCE OFF
+   FEEDBACK OFF
+   INCREMENTAL OFF
+   INTERFACE_TYPE PHYSICAL
+   MAX_ERRORS 500
+   MERGE_MINIMUM 5
+   NET_NAME_CHARS '#%&()*+-./:=>?@[]^_`|'
+   NET_NAME_LENGTH 24
+   OVERSIGHTS ON
+   REPLACE_CHECK OFF
+   SINGLE_NODE_NETS ON
+   SPLIT_MINIMUM 0
+   SUPPRESS   20
+   WARNINGS ON
+
+ No error detected
+ No oversight detected
+ No warning detected
+
+cpu time      0:00:17
+elapsed time  0:00:00
+

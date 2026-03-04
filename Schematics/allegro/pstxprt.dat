@@ -1,0 +1,752 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 25.1.0 d001Dec-05-2025 at 17:34:24 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='STABILIZATOR_ERS_NDC';
+ POST_TIME='Sep 14 2025 20:02:13';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ D6 'D1N4148_1_SMD0805_D1N4148':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS25437@STABILIZATOR_ERS_NDC.D1N4148_1.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins25437@stabilizator_ers_ndc.\d1n4148_1.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins25437@stabilizator_ers_ndc.\d1n4148_1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(220,360)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(220,360,240,370)',
+ SECTION='';
+
+PART_NAME
+ D7 'D1N4148_2_SMD0805_D1N4148':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS25523@STABILIZATOR_ERS_NDC.D1N4148_2.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins25523@stabilizator_ers_ndc.\d1n4148_2.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins25523@stabilizator_ers_ndc.\d1n4148_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(220,500)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(220,500,240,510)',
+ SECTION='';
+
+PART_NAME
+ DZ1 'BZX84-C5V6_2_TO236AASOT23_BZX84-C5V6':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15273@STABILIZATOR_ERS_NDC.BZX84-C5V6_2.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15273@stabilizator_ers_ndc.\bzx84-c5v6_2.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15273@stabilizator_ers_ndc.\bzx84-c5v6_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,380)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(150,380,170,410)',
+ SECTION='';
+
+PART_NAME
+ J1 'CONN TRBLK 2_SMR2512_CONN TRBLK 2':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS65232@CONNECTOR.CONN TRBLK 2.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins65232@connector.\conn trblk 2.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins65232@connector.\conn trblk 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(10,120)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(10,120,40,140)',
+ SECTION='';
+
+PART_NAME
+ J2 'CONN TRBLK 2_SMR2512_CONN TRBLK 2':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS65535@CONNECTOR.CONN TRBLK 2.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins65535@connector.\conn trblk 2.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins65535@connector.\conn trblk 2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,100)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(860,100,890,120)',
+ SECTION='';
+
+PART_NAME
+ LED1 'LED_1_SMD080512_3V,LED,LED':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS19909@STABILIZATOR_ERS_NDC.LED_1.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins19909@stabilizator_ers_ndc.\led_1.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins19909@stabilizator_ers_ndc.\led_1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,70)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,70,90,110)',
+ SECTION='';
+
+PART_NAME
+ LED2 'LED_1_SMD080512_3V,LED,LED':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS20029@STABILIZATOR_ERS_NDC.LED_1.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins20029@stabilizator_ers_ndc.\led_1.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins20029@stabilizator_ers_ndc.\led_1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(810,300)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(810,300,830,340)',
+ SECTION='';
+
+PART_NAME
+ Q1 'QBC856B_0_TO236AASOT23_QBC856B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14807@STABILIZATOR_ERS_NDC.QBC856B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14807@stabilizator_ers_ndc.\qbc856b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14807@stabilizator_ers_ndc.\qbc856b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(140,170)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(140,170,160,190)',
+ SECTION='';
+
+PART_NAME
+ Q2 'QBC846B_0_TO236AASOT23_QBC846B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14935@STABILIZATOR_ERS_NDC.QBC846B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14935@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14935@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,220)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,220,290,240)',
+ SECTION='';
+
+PART_NAME
+ Q3 'QBC846B_0_TO236AASOT23_QBC846B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14961@STABILIZATOR_ERS_NDC.QBC846B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14961@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14961@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(370,220)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(370,220,390,240)',
+ SECTION='';
+
+PART_NAME
+ Q4 'QBC856B_0_TO236AASOT23_QBC856B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14709@STABILIZATOR_ERS_NDC.QBC856B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14709@stabilizator_ers_ndc.\qbc856b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14709@stabilizator_ers_ndc.\qbc856b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(290,140)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(290,140,310,160)',
+ SECTION='';
+
+PART_NAME
+ Q5 'QBC856B_0_TO236AASOT23_QBC856B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14735@STABILIZATOR_ERS_NDC.QBC856B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14735@stabilizator_ers_ndc.\qbc856b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14735@stabilizator_ers_ndc.\qbc856b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(350,140)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(350,140,370,160)',
+ SECTION='';
+
+PART_NAME
+ Q6 'QBC846B_0_TO236AASOT23_QBC846B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15181@STABILIZATOR_ERS_NDC.QBC846B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15181@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15181@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(310,310)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(310,310,330,330)',
+ SECTION='';
+
+PART_NAME
+ Q7 'QMJD31C_0_TO-252-3_QMJD31C':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS32495@STABILIZATOR_ERS_NDC.QMJD31C_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins32495@stabilizator_ers_ndc.\qmjd31c_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins32495@stabilizator_ers_ndc.\qmjd31c_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,30)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,30,440,50)',
+ SECTION='';
+
+PART_NAME
+ Q8 'QBC846B_0_TO236AASOT23_QBC846B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15083@STABILIZATOR_ERS_NDC.QBC846B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15083@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15083@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(410,270)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(410,270,430,290)',
+ SECTION='';
+
+PART_NAME
+ Q9 'QBC846B_0_TO236AASOT23_QBC846B':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14775@STABILIZATOR_ERS_NDC.QBC846B_0.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14775@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14775@stabilizator_ers_ndc.\qbc846b_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(460,160)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(460,160,480,180)',
+ SECTION='';
+
+PART_NAME
+ R1 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14915@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14915@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14915@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,210)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,210,90,230)',
+ SECTION='';
+
+PART_NAME
+ R10 'R_RESC2012X65N_10K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14487@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14487@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14487@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(220,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(220,50,240,70)',
+ SECTION='';
+
+PART_NAME
+ R11 'R_RESC2012X65N_82':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15313@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15313@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15313@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,380)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(320,380,340,400)',
+ SECTION='';
+
+PART_NAME
+ R12 'R_RESC2012X65N_68':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15419@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15419@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15419@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(320,450)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(320,450,340,470)',
+ SECTION='';
+
+PART_NAME
+ R13 'R_RESC2012X65N_820':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14507@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14507@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14507@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(280,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(280,50,300,70)',
+ SECTION='';
+
+PART_NAME
+ R14 'R_RESC2012X65N_820':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14527@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14527@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14527@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(360,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(360,50,380,70)',
+ SECTION='';
+
+PART_NAME
+ R15 'R_RESC2012X65N_10K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15063@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15063@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15063@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,270)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,270,270,290)',
+ SECTION='';
+
+PART_NAME
+ R16 'R_RESC2012X65N_10K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS29346@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins29346@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins29346@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(290,270)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(290,270,310,290)',
+ SECTION='';
+
+PART_NAME
+ R17 'R_RESC2012X65N_2.2K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15333@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15333@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15333@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(370,400)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(370,400,390,420)',
+ SECTION='';
+
+PART_NAME
+ R18 'R_RESC2012X65N_0.47':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14321@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14321@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14321@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,20)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(500,20,520,40)',
+ SECTION='';
+
+PART_NAME
+ R19 'R_RESC2012X65N_0.47':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS18040@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins18040@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins18040@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(550,20)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(550,20,570,40)',
+ SECTION='';
+
+PART_NAME
+ R2 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15109@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15109@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15109@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,270)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,270,90,290)',
+ SECTION='';
+
+PART_NAME
+ R20 'R_RESC2012X65N_0.47':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS16708@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins16708@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins16708@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(600,20)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(600,20,620,40)',
+ SECTION='';
+
+PART_NAME
+ R21 'R_RESC2012X65N_0.47':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS16742@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins16742@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins16742@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,20)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,20,670,40)',
+ SECTION='';
+
+PART_NAME
+ R22 'R_RESC2012X65N_1':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS28151@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins28151@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins28151@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,60)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,60,670,80)',
+ SECTION='';
+
+PART_NAME
+ R23 'R_RESC2012X65N_15K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS37186@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins37186@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins37186@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,50,730,70)',
+ SECTION='';
+
+PART_NAME
+ R24 'R_RESC2012X65N_10K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS37313@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins37313@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins37313@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,320)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,320,730,340)',
+ SECTION='';
+
+PART_NAME
+ R26 'R_RESC2012X65N_1K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS37220@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins37220@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins37220@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,100)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,100,730,120)',
+ SECTION='';
+
+PART_NAME
+ R27 'R_RESC2012X65N_1.5K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS37254@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins37254@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins37254@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,160)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,160,730,180)',
+ SECTION='';
+
+PART_NAME
+ R28 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14665@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14665@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14665@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(810,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(810,50,830,70)',
+ SECTION='';
+
+PART_NAME
+ R29 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS22371@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins22371@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins22371@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(810,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(810,110,830,130)',
+ SECTION='';
+
+PART_NAME
+ R3 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15239@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15239@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15239@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,330)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,330,90,350)',
+ SECTION='';
+
+PART_NAME
+ R30 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS22405@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins22405@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins22405@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(810,160)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(810,160,830,180)',
+ SECTION='';
+
+PART_NAME
+ R4 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15293@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15293@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15293@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,390)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,390,90,410)',
+ SECTION='';
+
+PART_NAME
+ R5 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15399@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15399@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15399@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,460)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,460,90,480)',
+ SECTION='';
+
+PART_NAME
+ R6 'R_RESC2012X65N_470':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS15447@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins15447@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins15447@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,520)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,520,90,540)',
+ SECTION='';
+
+PART_NAME
+ R7 'R_RESC2012X65N_82':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14613@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14613@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14613@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(150,110,170,130)',
+ SECTION='';
+
+PART_NAME
+ R8 'R_RESC2012X65N_330':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14467@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14467@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14467@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(150,50,170,70)',
+ SECTION='';
+
+PART_NAME
+ R9 'R_RESC2012X65N_10K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS14637@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins14637@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins14637@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(220,120)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(220,120,240,140)',
+ SECTION='';
+
+PART_NAME
+ RL1 'R_RESC2012X65N_220':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS44997@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins44997@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins44997@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,50)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,50,780,70)',
+ SECTION='';
+
+PART_NAME
+ RL2 'R_RESC2012X65N_220':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS45031@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins45031@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins45031@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,90)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,90,780,110)',
+ SECTION='';
+
+PART_NAME
+ RL3 'R_RESC2012X65N_220':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS45065@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins45065@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins45065@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,160)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,160,780,180)',
+ SECTION='';
+
+PART_NAME
+ RL4 'R_RESC2012X65N_220':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS17547@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins17547@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins17547@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,220)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,220,780,240)',
+ SECTION='';
+
+PART_NAME
+ RL5 'R_RESC2012X65N_150':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS45279@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins45279@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins45279@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,300)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,300,780,320)',
+ SECTION='';
+
+PART_NAME
+ RL6 'R_RESC2012X65N_10':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS45313@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins45313@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins45313@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,370)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,370,780,390)',
+ SECTION='';
+
+PART_NAME
+ RL7 'R_RESC2012X65N_10':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS45347@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins45347@analog.\r.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins45347@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,460)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,460,780,480)',
+ SECTION='';
+
+PART_NAME
+ RP1 'POT_3314G-1-102E_10K':;
+
+SECTION_NUMBER 1
+ '@STABILIZATOR_ERS_NDC.SCHEMATIC1(SCH_1):INS37471@BREAKOUT.POT.NORMAL(CHIPS)':
+ C_PATH='@stabilizator_ers_ndc.schematic1(sch_1):ins37471@breakout.\pot.normal\(chips)',
+ P_PATH='@stabilizator_ers_ndc.schematic1(sch_1):page1_ins37471@breakout.\pot.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,220)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,220,730,240)',
+ SECTION='';
+
+END.

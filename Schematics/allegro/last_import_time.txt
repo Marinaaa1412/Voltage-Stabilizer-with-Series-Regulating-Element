@@ -1,0 +1,4 @@
+2025-12-05T17:34:24 ===> "c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstchip.dat"
+2025-12-05T17:34:24 ===> "c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstxnet.dat"
+2025-12-05T17:34:24 ===> "c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstxprt.dat"
+2025-12-05T17:34:24 ===> "c:/folder_proiect/p1_2025_432d_nedelcu_marina-elena_sers_n21_orcadx/schematics/allegro/pstdmlmodels.dat"

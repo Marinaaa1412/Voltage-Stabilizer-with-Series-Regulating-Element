@@ -1,0 +1,299 @@
+\t (00:00:03) allegro 25.1 P001 (4349869) [9/14/2025] Windows SPB 64-bit Edition
+\t (00:00:03)     Journal start - Sun Dec 14 22:16:21 2025
+\t (00:00:03)         Host=ZENBOOK_MARINA User=marin Pid=21552 CPUs=16
+\t (00:00:03) CmdLine= c:\cadence\orcadx_25.1\tools\bin\allegro.exe C:\folder_proiect\P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX\Schematics\allegro\stabilizator_ers_ndc.brd
+\t (00:00:03) 
+\t (00:00:03) Loading axlcore.cxt 
+\t (00:00:24) Opening existing design...
+\i (00:00:24) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "stabilizator_ers_ndc"
+\d (00:00:24) Design opened: C:/folder_proiect/P1_2025_432D_Nedelcu_Marina-Elena_SERS_N21_OrCADX/Schematics/allegro/stabilizator_ers_ndc.brd
+\i (00:00:24) trapsize 811
+\i (00:00:24) trapsize 829
+\i (00:00:25) trapsize 811
+\i (00:00:25) trapsize 641
+\i (00:00:25) trapsize 641
+\t (00:00:25) > Sending response DoneOpenBoard
+\i (00:00:28) updateport SearchPane
+\i (00:00:28) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:00:28) generaledit 
+\i (00:02:50) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:02:57) zoom in 1 
+\i (00:02:57) setwindow pcb
+\i (00:02:57) zoom in 779.07 1429.98
+\t (00:02:57) Loading consmgr.cxt 
+\t (00:02:57) Loading acns_formula.cxt 
+\i (00:02:57) trapsize 320
+\i (00:02:57) zoom in 1 
+\i (00:02:57) setwindow pcb
+\i (00:02:57) zoom in 782.28 1426.78
+\i (00:02:57) trapsize 160
+\i (00:02:57) zoom in 1 
+\i (00:02:57) setwindow pcb
+\i (00:02:57) zoom in 782.27 1426.47
+\i (00:02:57) trapsize 80
+\i (00:02:57) zoom out 1 
+\i (00:02:57) setwindow pcb
+\i (00:02:57) zoom out 775.23 1418.14
+\i (00:02:57) trapsize 160
+\i (00:03:01) zoom fit 
+\i (00:03:01) trapsize 641
+\i (00:03:02) zoom in 1 
+\i (00:03:02) setwindow pcb
+\i (00:03:02) zoom in 433.12 1459.45
+\i (00:03:02) trapsize 320
+\i (00:03:08) prmed 
+\i (00:03:09) setwindow form.prmedit
+\i (00:03:09) FORM prmedit text  
+\i (00:03:10) setwindow pcb
+\i (00:03:10) QtSignal UCPTextParametersWidget UCPTextParametersTabWidget currentChanged "Font Styles"
+\i (00:03:11) QtSignal UCPTextParametersWidget UCPTextParametersView selectionChanged
+\i (00:03:11) QtSignal UCPTextParametersWidget UCPTextParametersView selectionChanged
+\i (00:03:12) setwindow form.prmedit
+\i (00:03:12) FORM prmedit shapes  
+\i (00:03:13) FORM prmedit route  
+\i (00:03:15) FORM prmedit cancel  
+\i (00:03:15) setwindow pcb
+\i (00:03:15) generaledit 
+\i (00:03:16) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:03:16) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:03:16) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:03:16) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:05:53) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:05:53) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:05:54) pick grid 441.45 1453.04
+\t (00:05:54) last pick:  441.50 1453.00
+\i (00:05:56) setwindow form.find
+\i (00:05:56) FORM find all_off  
+\i (00:05:57) FORM find text YES 
+\i (00:05:58) setwindow pcb
+\i (00:05:58) prepopup 446.57 1457.53
+\i (00:06:01) pop dyn_option_select '@:@Show element' 
+\i (00:06:01) show element 
+\t (00:06:01) [22:22:19.338168] Periodic Lic check successful
+[22:22:19.862488] Feature usage summary:
+[22:22:19.862489] OrCAD_X_PCB_Professional_Plus  
+[22:22:19.862490] OrCAD_X_Professional_Plus  
+\i (00:06:01) updateport SearchPane
+\i (00:06:01) generaledit 
+\i (00:06:08) setwindow text
+\i (00:06:08) close
+\i (00:06:08) setwindow pcb
+\i (00:06:08) zoom out 1 
+\i (00:06:08) setwindow pcb
+\i (00:06:08) zoom out 927.06 1080.18
+\i (00:06:08) trapsize 641
+\i (00:06:09) zoom in 1 
+\i (00:06:09) setwindow pcb
+\i (00:06:09) zoom in 1239.71 944.36
+\i (00:06:09) trapsize 320
+\i (00:06:11) prepopup 1351.19 1178.20
+\i (00:06:13) pop dyn_option_select '@:@Show element' 
+\i (00:06:13) show element 
+\i (00:06:14) generaledit 
+\i (00:06:16) setwindow text
+\i (00:06:16) close
+\i (00:06:17) setwindow pcb
+\i (00:06:17) zoom out 1 
+\i (00:06:17) setwindow pcb
+\i (00:06:17) zoom out 705.41 1021.24
+\i (00:06:17) trapsize 641
+\i (00:06:18) roam x -96 
+\i (00:06:18) roam x -96
+\i (00:06:19) zoom in 1 
+\i (00:06:19) setwindow pcb
+\i (00:06:19) zoom in 1463.95 1073.77
+\i (00:06:19) trapsize 320
+\i (00:06:21) prepopup 1349.27 1183.33
+\i (00:06:25) pop dyn_option_select '@:@Show element' 
+\i (00:06:25) show element 
+\i (00:06:25) generaledit 
+\i (00:06:28) setwindow text
+\i (00:06:28) close
+\i (00:06:29) setwindow pcb
+\i (00:06:29) prepopup 1059.70 1300.57
+\i (00:06:32) pop dyn_option_select '@:@Show element' 
+\i (00:06:32) show element 
+\i (00:06:32) generaledit 
+\i (00:06:34) setwindow text
+\i (00:06:34) close
+\i (00:06:35) setwindow pcb
+\i (00:06:35) prepopup 1153.87 1444.08
+\i (00:06:37) pop dyn_option_select '@:@Show element' 
+\i (00:06:37) show element 
+\i (00:06:38) generaledit 
+\i (00:06:39) setwindow text
+\i (00:06:39) close
+\i (00:06:41) setwindow pcb
+\i (00:06:41) prepopup 1382.59 879.66
+\i (00:06:42) pop dyn_option_select '@:@Show element' 
+\i (00:06:43) show element 
+\i (00:06:43) generaledit 
+\i (00:06:44) setwindow text
+\i (00:06:44) close
+\i (00:06:44) setwindow pcb
+\i (00:06:44) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:44) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:44) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:44) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:49) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:49) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:49) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:51) prepopup 1512.64 870.69
+\i (00:06:52) pick grid 1607.46 772.03
+\t (00:06:52) last pick:  1607.50 772.00
+\i (00:06:59) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:59) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:06:59) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:07:52) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:07:52) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:08:02) zoom in 1 
+\i (00:08:02) setwindow pcb
+\i (00:08:02) zoom in 1145.54 989.21
+\i (00:08:02) trapsize 160
+\i (00:08:03) zoom in 1 
+\i (00:08:03) setwindow pcb
+\i (00:08:03) zoom in 1117.35 984.73
+\i (00:08:03) trapsize 80
+\i (00:08:06) zoom out 1 
+\i (00:08:06) setwindow pcb
+\i (00:08:06) zoom out 1152.58 999.63
+\i (00:08:06) trapsize 160
+\i (00:08:07) zoom out 1 
+\i (00:08:07) setwindow pcb
+\i (00:08:07) zoom out 1216.33 965.68
+\i (00:08:07) trapsize 320
+\i (00:08:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:08:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:08:10) zoom out 1 
+\i (00:08:10) setwindow pcb
+\i (00:08:10) zoom out 1078.58 955.43
+\i (00:08:10) trapsize 641
+\i (00:08:11) zoom out 1 
+\i (00:08:11) setwindow pcb
+\i (00:08:11) zoom out 1264.37 1032.31
+\i (00:08:11) trapsize 1281
+\i (00:08:11) zoom in 1 
+\i (00:08:11) setwindow pcb
+\i (00:08:11) zoom in 1413.01 1024.62
+\i (00:08:11) trapsize 641
+\i (00:08:12) roam y 96 
+\i (00:08:12) roam y 96
+\i (00:08:13) roam y 96 
+\i (00:08:13) roam y 96
+\i (00:08:13) roam y 96 
+\i (00:08:13) roam y 96
+\i (00:08:14) roam y 96 
+\i (00:08:14) roam y 96
+\i (00:08:14) roam y 96 
+\i (00:08:14) roam y 96
+\i (00:08:14) roam y 96 
+\i (00:08:14) roam y 96
+\i (00:08:14) roam y 96 
+\i (00:08:14) roam y 96
+\i (00:08:14) roam y 96 
+\i (00:08:14) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) roam y 96 
+\i (00:08:15) roam y 96
+\i (00:08:15) zoom out 1 
+\i (00:08:15) setwindow pcb
+\i (00:08:15) zoom out 1585.99 -861.28
+\i (00:08:15) trapsize 1281
+\i (00:08:15) zoom out 1 
+\i (00:08:15) setwindow pcb
+\i (00:08:15) zoom out 1585.99 -861.28
+\i (00:08:16) trapsize 2563
+\i (00:08:16) zoom in 1 
+\i (00:08:16) setwindow pcb
+\i (00:08:16) zoom in 667.10 35.66
+\i (00:08:16) trapsize 1281
+\i (00:08:16) zoom in 1 
+\i (00:08:16) setwindow pcb
+\i (00:08:16) zoom in 603.04 238.11
+\i (00:08:16) trapsize 641
+\i (00:08:17) roam y -96 
+\i (00:08:17) roam y -96
+\i (00:08:18) roam y -96 
+\i (00:08:18) roam y -96
+\i (00:08:18) roam y -96 
+\i (00:08:18) roam y -96
+\i (00:08:18) roam y -96 
+\i (00:08:18) roam y -96
+\i (00:08:19) roam y -96 
+\i (00:08:19) roam y -96
+\i (00:08:19) roam y -96 
+\i (00:08:19) roam y -96
+\i (00:08:22) roam x 96 
+\i (00:08:22) roam x 96
+\i (00:08:24) zoom in 1 
+\i (00:08:25) setwindow pcb
+\i (00:08:25) zoom in 1034.84 1434.87
+\i (00:08:25) trapsize 320
+\i (00:08:29) zoom out 1 
+\i (00:08:29) setwindow pcb
+\i (00:08:29) zoom out 1132.86 1370.16
+\i (00:08:29) trapsize 641
+\i (00:08:30) roam y 96 
+\i (00:08:30) roam y 96
+\i (00:08:31) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:14:50) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:14:50) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:14:50) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:14:52) roam x 96 
+\i (00:14:52) roam x 96
+\i (00:14:53) roam x 96 
+\i (00:14:53) roam x 96
+\i (00:14:53) roam x 96 
+\i (00:14:53) roam x 96
+\i (00:14:53) roam x 96 
+\i (00:14:53) roam x 96
+\i (00:14:57) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:14:57) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:14:58) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:21:48) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:21:48) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:22:52) xsection 
+\t (00:22:52) [22:39:10.026403] Periodic Lic check successful
+[22:39:10.550714] Feature usage summary:
+[22:39:10.550715] OrCAD_X_PCB_Professional_Plus  
+[22:39:10.550720] OrCAD_X_Professional_Plus  
+\i (00:23:36) QtSignal SPBMainWindow CCMQtXSectionDlg closed
+\i (00:23:36) QtSignal m_vSplitter m_stackupsTab currentChanged
+\i (00:23:36) QtSignal m_vSplitter m_stackupsTab currentChanged
+\i (00:23:36) QtSignal CCMQtXSectionDlg AddLayerDlg closed
+\i (00:23:37) updateport SearchPane
+\i (00:23:37) generaledit 
+\i (00:23:43) setwindow form.find
+\i (00:23:43) FORM find all_on  
+\i (00:23:45) setwindow pcb
+\i (00:23:45) prepopup 1084.81 140.72
+\i (00:23:58) pop dyn_option_select 'Modify design padstack@:@All instances' 
+\i (00:23:58) mod padstack 
+\i (00:24:22) updateport SearchPane
+\i (00:24:22) generaledit 
+\i (00:24:22) exit 
+\e (00:24:22) Do you want to save the changes you made to stabilizator_ers_ndc.brd?
+\i (00:24:25) fillin menu_cancel 
+\i (00:24:25) generaledit 
+\i (00:24:26) save 
+\i (00:24:30) fillin yes 
+\t (00:24:30) > Sending response DoneOpenBoard
+\i (00:24:30) generaledit 
+\i (00:24:32) exit 
+\t (00:24:32) Lic Summary:
+[22:40:50.347457] Cdslmd servers:C:\Users\marin\AppData\Roaming\Cadence\VBL\SPB\license\license.txt
+[22:40:50.347937] Feature usage summary:
+[22:40:50.347939] OrCAD_X_PCB_Professional_Plus  
+[22:40:50.347944] OrCAD_X_Professional_Plus  
+\t (00:24:32)     Journal end - Sun Dec 14 22:40:50 2025

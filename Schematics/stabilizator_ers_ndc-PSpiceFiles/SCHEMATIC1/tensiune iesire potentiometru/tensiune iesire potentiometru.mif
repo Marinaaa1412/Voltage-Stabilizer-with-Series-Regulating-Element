@@ -1,0 +1,7 @@
+ lib=, offset=476, size=771
+ lib=, offset=475, size=781
+ lib=, offset=468, size=190
+ lib=, offset=497, size=476
+ lib=C:\Cadence\OrCADX_25.1\tools\PSpice\Library\diode.lib, offset=19555, size=328
+ lib=C:\Cadence\OrCADX_25.1\tools\PSpice\Library\PSpiceModelApps.lib, offset=125, size=215
+ lib=C:\Cadence\OrCADX_25.1\tools\PSpice\Library\breakout.lib, offset=8241, size=133

@@ -1,0 +1,203 @@
+
+**** 11/15/25 19:06:57 *** PSpice 25.1.0 (14 September 2025) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Tensiune_Intrare"  [ c:\proiect cef2\stabilizator_ers_ndc-pspicefiles\schematic1\tensiune_intrare.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Tensiune_Intrare.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../stabilizator_ers_ndc-pspicefiles/stabilizator_ers_ndc.lib" 
+.LIB "../../../lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/modele_a1_lib/bc846b.lib" 
+.LIB "../../../lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/modele_a1_lib/bc856b.lib" 
+.LIB "../../../lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/modele_a1_lib/bzx84c5v6.lib" 
+.LIB "../../../lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/modele_a1_lib/mjd31cg.lib" 
+.LIB "../../../lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/modele_a1_lib/1n4148.lib" 
+* From [PSPICE NETLIST] section of C:\Users\marin\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\25.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V1 37.8 42 0.001 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source STABILIZATOR_ERS_NDC
+R_R11         N15363 N15261  82 TC=0,0 
+R_R6         0 N15441  470 TC=0,0 
+R_R13         N14583 N14343  820 TC=0,0 
+R_R4         N15359 N15271  470 TC=0,0 
+R_R28         N22425 N14443  470 TC=0,0 
+R_R12         0 N15363  68 TC=0,0 
+V_V1         N14343 0 42
+Q_Q1         N14893 N14635 N14707 QBC856B 
+R_R5         N15441 N15359  470 TC=0,0 
+R_R10         N14579 N14343  10k TC=0,0 
+R_R18         N14419 N17844  0.47 TC=0,0 
+Q_Q9         N14549 N14419 N14443 QBC846B 
+Q_Q8         N14549 N15145 0 QBC846B 
+R_R3         N15271 N15179  470 TC=0,0 
+R_R9         N14763 N14579  10k TC=0,0 
+Q_Q6         N15039 N14763 N15261 QBC846B 
+R_R7         N14707 N14575  82 TC=0,0 
+R_R2         N15179 N15035  470 TC=0,0 
+D_Dz         0 N14893 BZX84-C5V6 
+Q_Q3         N14549 N15029 N15039 QBC846B 
+R_R8         N14575 N14343  330 TC=0,0 
+R_R15         N14893 N150730  10k TC=0,0 
+Q_Q4         N14767 N14767 N14583 QBC856B 
+R_R14         N14589 N14343  820 TC=0,0 
+Q_Q2         N14767 N14893 N15039 QBC846B 
+Q_Q5         N14549 N14767 N14589 QBC856B 
+R_R17         0 N15145  2.2k TC=0,0 
+R_R1         N15035 N14635  470 TC=0,0 
+R_R20         N17848 N16837  0.47 TC=0,0 
+R_R21         N16837 N14443  0.47 TC=0,0 
+R_RL4         N45403 N45407  220 TC=0,0 
+R_R19         N17844 N17848  0.47 TC=0,0 
+X_LED1         N14343 N14635 LED PARAMS: IS=1.7603e-27 RS=1  BV=5 IBV=5e-6     
++     
+X_LED2         N36759 0 LED PARAMS: IS=1.7603e-27 RS=1  BV=5 IBV=5e-6         
+R_R29         N22429 N22425  470 TC=0,0 
+R_R30         N36755 N22429  330 TC=0,0 
+D_D6         N14763 N24154 D1N4148 
+D_D7         N24154 0 D1N4148 
+R_R22         N16837 N14443  1 TC=0,0 
+R_R16         N150730 N15145  10k TC=0,0 
+Q_Q7         N14343 N14549 N14419 QMJD31C 
+R_R31         N36759 N36755  82 TC=0,0 
+R_R23         N37291 N14443  15k TC=0,0 
+R_R26         N37295 N37291  1k TC=0,0 
+R_R27         N37497 N37295  1.5k TC=0,0 
+R_R24         N37439 N37493  10k TC=0,0 
+R_R25         0 N37439  100 TC=0,0 
+X_Rp         N37497 N15029 N37493 POT PARAMS: SET={potentiometru} VALUE=10k
+R_RL1         N45415 N14443  220 TC=0,0 
+R_RL2         N45411 N45415  220 TC=0,0 
+R_RL3         N45407 N45411  220 TC=0,0 
+R_RL5         N45399 N45403  150 TC=0,0 
+R_RL6         N45395 N45399  10 TC=0,0 
+R_RL7         0 N45395  10 TC=0,0 
+.PARAM  potentiometru=0 sarcina=1050
+
+**** RESUMING Tensiune_Intrare.cir ****
+.END
+
+**** 11/15/25 19:06:57 *** PSpice 25.1.0 (14 September 2025) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Tensiune_Intrare"  [ c:\proiect cef2\stabilizator_ers_ndc-pspicefiles\schematic1\tensiune_intrare.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               BZX84-C5V6      D1N4148         X_LED1.model201 X_LED2.model201 
+          IS    2.666500E-18    2.682000E-09    1.760300E-27    1.760300E-27 
+           N     .82284         1.836           2               2            
+         ISR    1.266600E-09    1.565000E-09                                 
+         IKF     .01176          .04417                                      
+          BV    5.7078        100               5               5            
+         IBV     .35715       100.000000E-06    5.000000E-06    5.000000E-06 
+          RS     .51617          .5664          1               1            
+          TT   78.483000E-09   11.540000E-09                                 
+         CJO  137.100000E-12    4.000000E-12                                 
+          VJ     .72637          .5                                          
+           M     .34532          .3333                                       
+
+
+**** 11/15/25 19:06:57 *** PSpice 25.1.0 (14 September 2025) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Tensiune_Intrare"  [ c:\proiect cef2\stabilizator_ers_ndc-pspicefiles\schematic1\tensiune_intrare.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QBC846B         QBC856B         QMJD31C         
+               NPN             PNP             NPN             
+       LEVEL    1               1               1            
+          IS   18.220000E-15   20.140000E-15   90.620200E-12 
+          EG                                    1.05         
+          BF  324.4           315.3             3.418700E+03 
+          NF     .9932           .9974          1.17603      
+         VAF   82              39.15           29.2393       
+         IKF     .109            .079            .108267     
+         ISE  289.400000E-18    6.578000E-15  537.193000E-09 
+          NE    1.4             1.45            4            
+          BR    8.29            8.68          367.353        
+          NR     .9931           .9952          5            
+         VAR   17.9             9.5             1.631        
+         IKR     .09             .09            1.15207      
+         ISC    9.982000E-12   16.330000E-15    1.157540E-09 
+          NC    1.763           1.15            1.49179      
+         ISS    0               0               0            
+          RB   10              10              22.4853       
+         RBM    5               5.000000E-06    1.000000E-12 
+         IRB    5.000000E-06    5.000000E-06    2.209370E-03 
+          RE     .649            .663         100.000000E-06 
+          RC     .7014           .718            .138633     
+         CJE   12.440000E-12   11.350000E-12  373.889000E-12 
+         VJE     .7579           .7071           .67672      
+         MJE     .3656           .3808           .575056     
+         CJC    3.347000E-12    6.395000E-12  352.510000E-12 
+         VJC     .5463           .4951           .884306     
+         MJC     .391            .44             .473486     
+        XCJC     .6193           .6288           .1          
+         CJS    0               0               0            
+         VJS     .75             .75             .75         
+         MJS     .333            .333            .5          
+          FC     .979            .9059           .8          
+          TF  490.800000E-12  654.600000E-12   10.000000E-09 
+         XTF    9.51            5.387           3.4926       
+         VTF    2.927           6.245          12.6615       
+         ITF     .3131           .2108           .052395     
+          TR   90.000000E-09   55.000000E-09    3.298030E-06 
+         XTB                                  999.997000E-15 
+         XTI                                    1.000000E-12 
+          KF    0               0               0            
+          AF    1               1               1            
+          CN    2.42            2.2             2.42         
+           D     .87             .52             .87         
+
+
+
+          JOB CONCLUDED
+
+**** 11/15/25 19:06:57 *** PSpice 25.1.0 (14 September 2025) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Tensiune_Intrare"  [ c:\proiect cef2\stabilizator_ers_ndc-pspicefiles\schematic1\tensiune_intrare.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .20
+
