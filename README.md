@@ -1,5 +1,4 @@
 ﻿# Voltage-Stabilizer-with-Series-Regulating-Element
-## Project: Fundamental Electronic Circuits – 2 (Stage II)
 
 This repository contains the design and technical documentation for a linear voltage stabilizer project developed at the **National University of Science and Technology Politehnica Bucharest**.
 
@@ -41,5 +40,6 @@ The system uses a negative feedback loop to maintain a constant output despite i
 ### Efficiency and Dissipation
 * **Q7 Dissipation:** Calculated at approximately $1.1\text{W}$ under standard load, but designed to handle up to $15\text{W}$.
 * **Visual Signaling:** Includes LED1 for input presence and LED2 for output status.
+
 
 
